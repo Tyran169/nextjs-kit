@@ -1,0 +1,44 @@
+{
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": false,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[postcss]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": false,
+  "editor.rulers": [80],
+  "editor.minimap.enabled": true,
+  "editor.renderWhitespace": "all",
+  "editor.linkedEditing": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+
+  "emmet.showExpandedAbbreviation": "always",
+
+  "tailwindCSS.classFunctions": ["cva", "cx", "tw", "clsx", "twMerge", "cn"],
+  "tailwindCSS.classAttributes": [
+    "css",
+    "class",
+    "className",
+    "data-.*",
+    ".*Style[s]*",
+    ".*Style[s]: .*",
+    ".*Class[es]*",
+    ".*Class[es]: .*"
+  ],
+  "tailwindCSS.lint.suggestCanonicalClasses": "ignore",
+
+  "search.exclude": {
+    "node_modules": true,
+    ".next": true,
+    "dist": true
+  },
+
+  "js/ts.tsdk.path": "node_modules/typescript/lib"
+}

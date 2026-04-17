@@ -1,0 +1,42 @@
+{
+  "arrowParens": "always",
+  "semi": true,
+  "trailingComma": "none",
+  "tabWidth": 2,
+  "endOfLine": "lf",
+  "useTabs": false,
+  "singleQuote": true,
+  "printWidth": 80,
+  "plugins": [
+    "@trivago/prettier-plugin-sort-imports",
+    "prettier-plugin-tailwindcss"
+  ],
+
+  "tailwindStylesheet": "./src/styles/globals.css",
+  "tailwindAttributes": [
+    "css",
+    "class",
+    "className",
+    "/data-.*/",
+    "/.*Style[s]*/",
+    "/.*Style[s]: .*/",
+    "/.*Class[es]*/",
+    "/.*Class[es]: .*/"
+  ],
+  "tailwindFunctions": ["cva", "cx", "tw", "clsx", "twMerge", "cn"],
+
+  "importOrder": [
+    "<BUILTIN_MODULES>",
+    "^(react/(.*)$)|^(react$)|^(react-dom/(.*)$)|^(react-dom$)",
+    "^next(/.*)?$",
+    "<THIRD_PARTY_MODULES>",
+    "^@/components/(.*)$",
+    "^@/hooks/(.*)$",
+    "^@/lib/(.*)$",
+    "^[./]",
+    "^.*\\.css$",
+    "^server-only$"
+  ],
+  "importOrderSeparation": true,
+  "importOrderSortSpecifiers": true
+}
